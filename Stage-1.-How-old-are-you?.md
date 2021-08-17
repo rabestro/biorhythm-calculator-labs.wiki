@@ -48,3 +48,19 @@ Zodiac Sign: Capricorn
       Dates: December 22nd - January 19th
   Lucky Day: Saturday
 ```
+
+### Example 2
+
+```
+   Birthday: Friday, March 14, 2003
+      Today: Saturday, January 10, 2032
+       Days: 10,529
+        Age: 28 years, 9 months and 27 days
+
+Zodiac Sign: Pisces
+     Symbol: Two Fish
+      Dates: February 19th - March 20th
+  Lucky Day: Saturday
+
+  Today is a lucky day for Pisces!
+```
