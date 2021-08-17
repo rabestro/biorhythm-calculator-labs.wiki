@@ -1,1 +1,1 @@
-[[Home|Home]][[Stage 1|Stage 1]]
+[[Home|Home]] | [[Stage 1|Stage 1]]
