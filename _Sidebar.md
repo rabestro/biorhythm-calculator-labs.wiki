@@ -1,6 +1,6 @@
 ## What you’ll do and what you’ll learn
 
-* Stage 1
+* How old are you?
 * Stage 2
 * Stage 3
 * Stage 4
