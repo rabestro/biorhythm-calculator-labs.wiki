@@ -6,3 +6,5 @@ At the beginning of the 20th century, several scientists from different countrie
 ## Learning Outcomes
 You will perfectly learn how to juggle dates in Java, moreover, you will create and use your own date formatters.
 
+## What you’ll do and what you’ll learn
+
