@@ -14,7 +14,7 @@
 ## Theory
 
 ## Examples
-
+### Example 1
 ```text
 > Task :Stage1.main()
 
