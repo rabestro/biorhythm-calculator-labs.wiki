@@ -1,6 +1,6 @@
 ## What you’ll do and what you’ll learn
 
-* How old are you?
+* [[How old are you?|Stage 1]]
 * Stage 2
 * Stage 3
 * Stage 4
