@@ -18,4 +18,4 @@
 | Pattern | `LocalDate::with`
 | --- | ---
 | `MM-DD` | `MonthDay` |
-| <DayOfWeek> | [`DayOfWeek`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html#adjustInto(java.time.temporal.Temporal))
+| _DayOfWeek_ | [`DayOfWeek`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html#adjustInto(java.time.temporal.Temporal))
