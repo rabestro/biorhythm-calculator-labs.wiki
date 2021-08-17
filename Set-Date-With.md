@@ -15,8 +15,8 @@
 | `DDD`  | `LocalDate::withDayOfYear`
 
 ## TemporalAdjuster
-| Pattern | `LocalDate::with`
-| --- | ---
-| `MM-DD` | `MonthDay` |
-| _DayOfWeek_ | [`DayOfWeek`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html#adjustInto(java.time.temporal.Temporal))
-| _Month_ | [`Month`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Month.html#adjustInto(java.time.temporal.Temporal))
+| Pattern | `LocalDate::with` | Examples
+| --- | --- | ---
+| `MM-DD` | `MonthDay` | `04-23`
+| _DayOfWeek_ | [`DayOfWeek`] (https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html#adjustInto(java.time.temporal.Temporal)) | `sunday`
+| _Month_ | [`Month`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Month.html#adjustInto(java.time.temporal.Temporal)) | `january`
