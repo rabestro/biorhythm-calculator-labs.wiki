@@ -1,2 +1,8 @@
-Welcome to the biorhythm-calculator-labs wiki!
+# Biorhythms Calculator
+
+## About 
+At the beginning of the 20th century, several scientists from different countries develop the theory about the existence of cyclical biological rhythms in humans that affect various attributes. In this project, we invite you to become a scientist and conduct your own research on this theory.
+
+## Learning Outcomes
+You will perfectly learn how to juggle dates in Java, moreover, you will create and use your own date formatters.
 
