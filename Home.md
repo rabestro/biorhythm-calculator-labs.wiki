@@ -8,3 +8,4 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
 
 ## What you’ll do and what you’ll learn
 
+* Stage 1/8: How old are you?
