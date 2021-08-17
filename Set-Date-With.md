@@ -6,3 +6,16 @@
 | [`LocalDate::withMonth`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/LocalDate.html#withMonth(int)) | | `XII`
 | [`LocalDate::withDayOfYear`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/LocalDate.html#withDayOfYear(int)) | `\d{3}` | `045`
 | [`LocalDate::withDayOfMonth`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/LocalDate.html#withDayOfMonth(int)) | `\d{2}` | `29`
+
+
+| Pattern | Methods
+| --- | ---
+| `YYYY-MM-DD` | `LocalDate::parse`
+| `YYYY` | `LocalDate::withYear`
+| `DDD`  | `LocalDate::withDayOfYear`
+
+## TemporalAdjuster
+| Pattern | `LocalDate::with`
+| --- | ---
+| `MM-DD` | `MonthDay` |
+| <DayOfWeek> | [`DayOfWeek`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html#adjustInto(java.time.temporal.Temporal))
