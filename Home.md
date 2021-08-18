@@ -20,7 +20,7 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
   Calculate and print the monthly biorhythms report
 * ### [[Stage 6/8: Annual Report|Stage-6]]
   Prepare and print the annual biorhythms report
-* ### [[Stage 7/8: Scale instead of numbers|Stage-7]]
-  Invent a graphic representation of biorhythms 
-* ### [[Stage 8/8: Graphics of Biorhythms|Stage-8]]
+* ### [[Stage 7/8: Putting it all together|Stage-7]]
+  All information in the summary report 
+* ### [[Stage 8/8: Graphs instead of numbers|Stage-8]]
   Create and print nice looking graphs
