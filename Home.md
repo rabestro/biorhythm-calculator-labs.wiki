@@ -8,6 +8,6 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
 
 ## What you’ll do and what you’ll learn
 
-* [[Stage 1/8: How old are you?|Stage-1]]
+* #### [[Stage 1/8: How old are you?|Stage-1]]
   Calculate an age for a given date of birth.
-* [[Stage 2/8: Daily Biorhythm Report|Stage-2]]
+* #### [[Stage 2/8: Daily Biorhythm Report|Stage-2]]
