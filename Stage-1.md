@@ -79,7 +79,7 @@ Please enter a birthday >1970-06-07
    Birthday: Sunday, June 7, 1970
       Today: Wednesday, August 18, 2021
        Days: 18,700
-        Age: 51 years, two months and 11 days
+        Age: 51 years, 2 months and 11 days
 
 Zodiac Sign: Gemini
      Symbol: The Twin
