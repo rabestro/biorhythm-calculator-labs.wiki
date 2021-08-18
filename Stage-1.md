@@ -5,7 +5,7 @@ At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.
 
 ## Objectives
 1. Ask for a date of birth. 
-2. The date shall be in range from 1900-01-01 to today (inclusive). 
+2. The date shall be in range from 1900-01-01 to today (inclusive). <br>
    Otherwise print an error message and return to first step.
 3. Print date of birth and today date in full format.
 4. Print number of living days
