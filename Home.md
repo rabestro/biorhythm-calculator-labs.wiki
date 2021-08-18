@@ -13,14 +13,14 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
 * ### [[Stage 2/8: Biorhythms for today|Stage-2]]
   Calculate and print the daily biorhythms report
 * ### [[Stage 3/8: Traveling in time|Stage-3]]
-  Inventing a time travel system.
+  Invent a time travel system.
 * ### [[Stage 4/8: Forecast for the week|Stage-4]]
-  Calculate and print the weekly biorhythms report
+  Forecast and print the weekly biorhythms report
 * ### [[Stage 5/8: Monthly Report|Stage-5]]
   Calculate and print the monthly biorhythms report
 * ### [[Stage 6/8: Annual Report|Stage-6]]
-  Calculate and print the annual biorhythms report
+  Prepare and print the annual biorhythms report
 * ### [[Stage 7/8: Scale instead of numbers|Stage-7]]
-  Inventing a graphic representation of biorhythms 
+  Invent a graphic representation of biorhythms 
 * ### [[Stage 8/8: Graphics of Biorhythms|Stage-8]]
-  Creating and print nice looking graphs
+  Create and print nice looking graphs
