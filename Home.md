@@ -10,7 +10,7 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
 
 * ### [[Stage 1/8: How old are you?|Stage-1]]
   Calculate an age for a given date of birth.
-* ### [[Stage 2/8: Daily Report|Stage-2]]
+* ### [[Stage 2/8: Biorhythms for today|Stage-2]]
   Calculate and print the daily biorhythms report
 * ### [[Stage 3/8: Traveling in time|Stage-2]]
   Inventing a time travel system.
