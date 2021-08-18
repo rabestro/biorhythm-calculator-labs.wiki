@@ -12,3 +12,5 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
   Calculate an age for a given date of birth.
 * ### [[Stage 2/8: Daily Biorhythm Report|Stage-2]]
   Calculate and print the daily biorhythms report
+* ### [[Stage 3/8: Weekly Report|Stage-3]]
+* ### [[Stage 4/8: Monthly Biorhythm Report|Stage-4]]
