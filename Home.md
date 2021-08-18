@@ -11,7 +11,7 @@ You will perfectly learn how to juggle dates in Java, moreover, you will create 
 * ### [[Stage 1/8: How old are you?|Stage-1]]
   Calculate an age for a given date of birth.
 * ### [[Stage 2/8: Biorhythms for today|Stage-2]]
-  Calculate and print the daily biorhythms report
+  Print the daily biorhythms report
 * ### [[Stage 3/8: Traveling in time|Stage-3]]
   Invent a time travel system.
 * ### [[Stage 4/8: Forecast for the week|Stage-4]]
