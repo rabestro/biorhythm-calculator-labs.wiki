@@ -14,6 +14,11 @@ After specifying the correct date, the program should calculate the person's age
        Days: 18,856
         Age: 51 years, 7 months and 16 days
 ```
+
+Since it is too boring to print only the age, we will add some more information about the zodiac sign.
+
+
+
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
 3. Print birthday and today dates in full format.
