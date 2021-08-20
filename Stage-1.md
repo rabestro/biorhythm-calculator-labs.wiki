@@ -8,12 +8,12 @@ At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.
 The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. 
 
 After specifying the correct date, the program should calculate the person's age to date and print the following information: birthday, today, days lived, age. Age should be printed in human-readable format, 1 should be replaced with word one, and if any time unit is missing (value is 0) then it should be omitted. If the date of birth entered is the same as today, then "just born" should be printed.
-
-`   Birthday: Thursday, January 01, 1970`
-      `Today: Tuesday, August 17, 2021`
-       `Days: 18,856`
-        `Age: 51 years, 7 months and 16 days`
-
+```
+   Birthday: Thursday, January 01, 1970
+      Today: Tuesday, August 17, 2021
+       Days: 18,856
+        Age: 51 years, 7 months and 16 days
+```
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
 3. Print birthday and today dates in full format.
