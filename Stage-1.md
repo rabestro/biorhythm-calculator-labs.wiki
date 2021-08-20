@@ -5,7 +5,12 @@ At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.
 
 ## Objectives
 
-The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01.
+The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. After specifying the correct date, the program should calculate the person's age to date and print the following information:
+- birthday
+- date of the current day
+- the number of days lived
+- age in the format of years, months and days.
+
 
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
