@@ -11,6 +11,11 @@ The biorhythm cycles begin at birth and upon launching the program should ask th
 - the number of days lived
 - age in the format of years, months and days.
 
+Date of birth and today's date must be in full format:
+- Name of the day of the week,
+- Full month name and day
+- Year
+Age should be printed in human-readable format, 1 should be replaced with word one, and if any time unit is missing (value is 0) then it should be omitted. If the date of birth entered is the same as today, then "just born" should be printed.
 
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
