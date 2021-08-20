@@ -17,7 +17,12 @@ After specifying the correct date, the program should calculate the person's age
 
 Since it is too boring to print only the age, we will add some more information about the zodiac sign.
 
-
+```
+Zodiac Sign: Capricorn
+     Symbol: The Sea-Goat
+      Dates: December 22nd - January 19th
+  Lucky Day: Saturday
+```
 
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
