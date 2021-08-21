@@ -47,6 +47,8 @@ In order not to search for information about the signs of the zodiac, all the ne
 | Aquarius      | The Water-Bearer | January, 20 | February, 18 | Saturday |
 | Pisces        | Two Fish | February, 19 | March, 20 | Saturday |
 
+Next, we will tell you which classes from the Java standard library will be useful for you to solve this stage.
+
 ## Theory
 
 ## Examples
