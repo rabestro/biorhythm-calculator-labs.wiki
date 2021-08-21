@@ -15,7 +15,9 @@ After specifying the correct date, the program should calculate the person's age
         Age: 51 years, 7 months and 16 days
 ```
 
-Since it is too boring to print only the age, we will add some more information about the zodiac sign.
+Since printing only the age is too boring, we will add the zodiac sign information for the entered birthday. The program should print the zodiac sign for the entered day, its symbol, period and lucky day of the week.
+
+Of course, if today is a lucky day for this sign, we should be happy to announce it!
 
 ```
 Zodiac Sign: Capricorn
