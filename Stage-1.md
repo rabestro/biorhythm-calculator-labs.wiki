@@ -3,6 +3,8 @@
 ## Description
 At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.org/wiki/Wilhelm_Fliess) noticed identical rhythms in the case histories of his patients. He observed active and passive phases in the physical, emotional, and mental aspects of humans. From these observations, he derived the [principle of the biorhythms](https://en.wikipedia.org/wiki/Biorhythm_(pseudoscience)): The physical curve with its cycle of 23 days, the emotional curve with 28 days, and the mental curve with 33 days.
 
+By the 60s, 70s, and 80s biorhythms had gained more popularity. From books to biorhythm calculators, many people had prescribed to the idea. Articles about biorhythms are found in scientific journals, but most of the studies (99 of 134) indicate that biorhythms are not valid and they are no better at predictions than random chance.
+
 ## Objectives
 
 The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. 
