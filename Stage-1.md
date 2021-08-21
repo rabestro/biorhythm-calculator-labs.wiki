@@ -5,6 +5,8 @@ At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.
 
 By the 60s, 70s, and 80s biorhythms had gained more popularity. From books to biorhythm calculators, many people had prescribed to the idea. Articles about biorhythms are found in scientific journals, but most of the studies (99 of 134) indicate that biorhythms are not valid and they are no better at predictions than random chance.
 
+In this project, we will help you create a human biological rhythm calculator and you can conduct your own research on this theory.
+
 ## Objectives
 
 The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. 
