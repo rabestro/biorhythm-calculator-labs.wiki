@@ -34,8 +34,18 @@ In order not to search for information about the signs of the zodiac, I have col
 
 | Zodiac Sign | Symbol | Start | End | Lucky Day |
 |---|---|:--|:--|---|
-
-
+| ARIES     | The Ram | MARCH, 21 | APRIL, 19 | TUESDAY |
+| TAURUS        | The Bull | APRIL, 20 | MAY, 20 | FRIDAY |
+| GEMINI        | The Twin | MAY, 21 | JUNE, 20 | WEDNESDAY |
+| CANCER        | The Crab | JUNE, 21 | JULY, 22 | SUNDAY |
+| LEO       | Lion | JULY, 23 | AUGUST, 22 | SUNDAY |
+| VIRGO     | The Maiden | AUGUST, 23 | SEPTEMBER, 22 | WEDNESDAY |
+| LIBRA     | The Scales | SEPTEMBER, 23 | OCTOBER, 22 | FRIDAY |
+| SCORPIO       | Scorpion | OCTOBER, 23 | NOVEMBER, 21 | TUESDAY |
+| SAGITTARIUS       | Archer | NOVEMBER, 22 | DECEMBER, 21 | THURSDAY |
+| CAPRICORN     | The Sea-Goat | DECEMBER, 22 | JANUARY, 19 | SATURDAY |
+| AQUARIUS      | The Water-Bearer | JANUARY, 20 | FEBRUARY, 18 | SATURDAY |
+| PISCES        | Two Fish | FEBRUARY, 19 | MARCH, 20 | SATURDAY |
 
 ## Theory
 
