@@ -33,7 +33,7 @@ Of course, if today is a lucky day for this sign, we should be happy to announce
 In order not to search for information about the signs of the zodiac, I have collected all the necessary data in the following table. Just copy all this data into your program.
 
 | Zodiac Sign | Symbol | Start | End | Lucky Day |
-|---|---|:--|:--|---|
+|:--|:--|:--|:--|:--|
 | ARIES     | The Ram | MARCH, 21 | APRIL, 19 | TUESDAY |
 | TAURUS        | The Bull | APRIL, 20 | MAY, 20 | FRIDAY |
 | GEMINI        | The Twin | MAY, 21 | JUNE, 20 | WEDNESDAY |
