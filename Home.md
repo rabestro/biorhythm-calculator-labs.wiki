@@ -3,8 +3,6 @@
 ## About 
 At the beginning of the 20th century, several scientists from different countries develop the theory about the existence of cyclical biological rhythms in humans that affect various attributes. In this project, we invite you to become a scientist and conduct your own research on this theory.
 
-By the 60s, 70s, and 80s biorhythms had gained more popularity. From books to biorhythm calculators, many people had prescribed to the idea. Articles about biorhythms are found in scientific journals, but most of the studies (99 of 134) indicate that biorhythms are not valid and they are no better at predictions than random chance.
-
 ## Learning Outcomes
 You will perfectly learn how to juggle dates in Java, moreover, you will create and use your own date formatters.
 
