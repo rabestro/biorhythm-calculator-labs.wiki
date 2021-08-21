@@ -30,6 +30,12 @@ Of course, if today is a lucky day for this sign, we should be happy to announce
 ```text
   Today is a lucky day for Pisces!
 ```
+In order not to search for information about the signs of the zodiac, I have collected all the necessary data in the following table. Just copy all this data into your program.
+
+| Zodiac Sign | Symbol | Start | End | Lucky Day |
+|---|---|:--|:--|---|
+
+
 
 ## Theory
 
