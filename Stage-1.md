@@ -27,8 +27,9 @@ Zodiac Sign: Capricorn
 
 Of course, if today is a lucky day for this sign, we should be happy to announce it!
 
-
-
+```text
+  Today is a lucky day for Pisces!
+```
 
 ## Theory
 
