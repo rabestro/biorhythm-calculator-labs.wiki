@@ -8,7 +8,8 @@ At the beginning of the last century, [Dr. Wilhelm Fliess](https://en.wikipedia.
 The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. 
 
 After specifying the correct date, the program should calculate the person's age to date and print the following information: birthday, today, days lived, age. Age should be printed in human-readable format, 1 should be replaced with word `one`, and if any time unit is missing (value is 0) then it should be omitted. If the date of birth entered is the same as today, then `just born` should be printed.
-```
+
+```text
    Birthday: Thursday, January 01, 1970
       Today: Tuesday, August 17, 2021
        Days: 18,856
@@ -17,14 +18,15 @@ After specifying the correct date, the program should calculate the person's age
 
 Since printing only the age is too boring, we will add the zodiac sign information for the entered birthday. The program should print the zodiac sign for the entered day, its symbol, period and lucky day of the week.
 
-Of course, if today is a lucky day for this sign, we should be happy to announce it!
-
-```
+```text
 Zodiac Sign: Capricorn
      Symbol: The Sea-Goat
       Dates: December 22nd - January 19th
   Lucky Day: Saturday
 ```
+
+Of course, if today is a lucky day for this sign, we should be happy to announce it!
+
 
 1. Ask for a date of birth. 
 2. Check that the date in a range from 1900-01-01 to today (inclusive).
