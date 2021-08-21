@@ -28,13 +28,7 @@ Zodiac Sign: Capricorn
 Of course, if today is a lucky day for this sign, we should be happy to announce it!
 
 
-1. Ask for a date of birth. 
-2. Check that the date in a range from 1900-01-01 to today (inclusive).
-3. Print birthday and today dates in full format.
-4. Print number of living days
-5. Print an age in human readable form (years, months, days)
-6. Print an information about zodiac sign for the date of birth.
-7. Print a "Lucky" message if today is a lucky day according to the zodiac sign.
+
 
 ## Theory
 
