@@ -1,5 +1,11 @@
 # Stage 2/8: Biorhythms for today
 
+## Description
+
+## Objectives
+
+## Theory
+
 ## Examples
 
 ```text
