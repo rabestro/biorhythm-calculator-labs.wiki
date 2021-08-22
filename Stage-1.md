@@ -65,7 +65,7 @@ Use the [`ChronoUnit.DAYS`](https://docs.oracle.com/en/java/javase/11/docs/api/j
 
 For the signs of the zodiac, we need to store the month and day of the beginning and end of the period, without specifying the year. And for this case, the `java.time` package has a special class [`MonthDay`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/MonthDay.html). Also use the [`Month`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Month.html) class for the month, and the [`DayOfWeek`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/DayOfWeek.html) class for the lucky day.
 
-Of course, you cannot directly compare objects of classes `LocalDate` and `MonthDay` but you can use method [`MonthDay::from`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/MonthDay.html#from(java.time.temporal.TemporalAccessor)) to obtain only month and day information from birthday. 
+Of course, you cannot directly compare objects of classes `LocalDate` and `MonthDay` but you can use method [`MonthDay::from`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/MonthDay.html#from(java.time.temporal.TemporalAccessor)) to obtain only month and day information from birthday. Then you can use the methods `MonthDay::isAfter` and `MonthDay::isBefore` to determine the zodiac sign for the entered birthday.
 
 
 ## Examples
