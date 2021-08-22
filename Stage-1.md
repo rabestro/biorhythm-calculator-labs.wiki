@@ -9,9 +9,9 @@ In this project, we will help you create a human biological rhythm calculator an
 
 ## Objectives
 
-The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. 
+The biorhythm cycles begin at birth and upon launching the program should ask the user for the date of birth. This date must not be later than today's date, and we add a limit for the earliest date at 1900-01-01. Date input must be in ISO format (YYYY-MM-DD). In case the user enters a date in the wrong format or the date is not in the valid range, the program should print an error message and ask for the date again.
 
-After specifying the correct date, the program should calculate the person's age to date and print the following information: birthday, today, days lived, age. Age should be printed in human-readable format, 1 should be replaced with word `one`, and if any time unit is missing (value is 0) then it should be omitted. If the date of birth entered is the same as today, then `just born` should be printed.
+After specifying the correct date, the program should calculate the person's age to date and print the following information: birthday, today, days lived, age. Dates must be printed in full format, including the name of the day of the week. Age should be printed in human-readable format where value 1 replaced by word `one`, and if any time unit is missing (value is 0) then it should be omitted. If the date of birth entered is the same as today, then `just born` for the age should be printed.
 
 ```text
    Birthday: Thursday, January 01, 1970
