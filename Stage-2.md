@@ -9,6 +9,15 @@ Biorhythm supporters claim that when a biorhythm is at a positive phase, people 
 ## Objectives
 
 
+| Rhythm | Period in days | Affects 
+| :-- | :-- | :--
+| Physical |   23 | endurance, strength, toughness, coordination |
+| Emotional |  28 | mood, sensitivity, creativity |
+| Intellectual |   33 | analytical thinking, logic, learning ability, memory |
+| Intuition |  38 | unconscious perception, hunches, instincts |
+| Aesthetic |  43 | creativity, perception of arts |
+| Awareness |  48 | cognition, learning, sense |
+| Spiritual |  53 | peace, harmony |
 
 ## Theory
 
