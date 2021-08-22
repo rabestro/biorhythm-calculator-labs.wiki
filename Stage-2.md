@@ -1,4 +1,4 @@
-# Daily Report
+# Stage 2/8: Biorhythms for today
 
 ## Examples
 
