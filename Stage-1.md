@@ -61,6 +61,8 @@ This stage uses the ISO standard to enter the date, so you can use the [`LocalDa
 
 There are several options for formatting the date. You can use the [`DateTimeFormatter`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/format/DateTimeFormatter.html) class and the [`FormatStyle.FULL`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/format/FormatStyle.html#FULL) style, or you can use the rich formatting capabilities of the [`Formatter`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Formatter.html) class. Both of these approaches will output a localized date, which is fine. The tests for this project will set `Locale.ENGLISH` at startup, so even if your program displays the date in your language but is written correctly, it should pass the tests.
 
+Use the [`ChronoUnit.DAYS`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/temporal/ChronoUnit.html#DAYS) class to calculate the number of days lived. This class supports the [`TemporalUnit`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/temporal/TemporalUnit.html) interface and you can use the [`TemporalUnit::between`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/temporal/TemporalUnit.html#between(java.time.temporal.Temporal,java.time.temporal.Temporal)) method to calculate the number of days between two dates.
+
 ## Examples
 
 ### Example 1
