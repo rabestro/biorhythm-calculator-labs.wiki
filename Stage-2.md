@@ -24,42 +24,55 @@ Biorhythm supporters claim that when a biorhythm is at a positive phase, people 
 ## Examples
 
 ```text
+> Task :Stage2.main()
+
 Welcome to the Biorhythm Calculator!
 
 Please specify a date of birth in format YYYY-MM-DD.
-It shall be in the range of 1900-01-01 to 2021-08-18.
+It shall be in the range of 1900-01-01 to 2021-08-22.
 
-Please enter a birthday >1970-06-07
+Please enter a birthday >1985-05-31
 
-   Birthday: Sunday, June 7, 1970
-      Today: Wednesday, August 18, 2021
-       Days: 18,700
-        Age: 51 years, two months and 11 days
+   Birthday: Friday, May 31, 1985
+      Today: Sunday, August 22, 2021
+       Days: 13,232
+        Age: 36 years, 2 months and 22 days
 
 Zodiac Sign: Gemini
      Symbol: The Twin
       Dates: May 21st - June 20th
   Lucky Day: Wednesday
 
-  Today is a lucky day for Gemini!
+Command processor started.
+Type help for available commands
+
+2021-08-22> help
+help           - prints information about available commands
+exit           - stops the command processor and exits from the program
+ask birthday   - Requests a new date of birth
+age info       - Calculates and prints age information for the report date
+zodiac info    - Prints Zodiac Sign info for the entered birthday
+daily report   - print daily report for selected date
+2021-08-22> daily report
 
  Daily Biorhythm Report
 
-   Birthday: 1970-06-07
-Report date: 2021-08-18
+   Birthday: 1985-05-31
+Report date: 2021-08-22
 
      Primary Biorhythms
 
-     Physical       27%
-     Emotional     -78%
-     Intellectual  -87%
-     Average       -46%
+     Physical       94%
+     Emotional     -43%
+     Intellectual  -19%
+     Average        11%
 
    Secondary Biorhythms
 
-     Intuition      61%
-     Aesthetic     -67%
-     Awareness     -50%
-     Spiritual     -88%
+     Intuition      97%
+     Aesthetic     -98%
+     Awareness     -87%
+     Spiritual     -85%
+2021-08-22> exit
 
 ```
