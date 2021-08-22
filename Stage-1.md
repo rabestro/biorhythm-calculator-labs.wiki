@@ -59,7 +59,7 @@ In this project, we will look at such an important topic as dates. In Java, the 
 
 This stage uses the ISO standard to enter the date, so you can use the LocalDate::parse method to get the date without any formatter. If the user makes a mistake when entering a date, a `DateTimeParseException` exception will be thrown and you need to add handling.
 
-There are several options for formatting the date. You can use the `DateTimeFormatter` class and the `FormatStyle.FULL` style, or you can use the rich formatting capabilities of the `Formatter` class. Both of these approaches will output a localized date, which is fine. The tests for this project will set `Locale.ENGLISH` at startup, so even if your program displays the date in your language but is written correctly, it should pass the tests.
+There are several options for formatting the date. You can use the `DateTimeFormatter` class and the [`FormatStyle.FULL`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/format/FormatStyle.html#FULL) style, or you can use the rich formatting capabilities of the `Formatter` class. Both of these approaches will output a localized date, which is fine. The tests for this project will set `Locale.ENGLISH` at startup, so even if your program displays the date in your language but is written correctly, it should pass the tests.
 
 ## Examples
 
