@@ -67,6 +67,7 @@ For the signs of the zodiac, we need to store the month and day of the beginning
 
 Of course, you cannot directly compare objects of classes `LocalDate` and `MonthDay` but you can use method [`MonthDay::from`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/MonthDay.html#from(java.time.temporal.TemporalAccessor)) to obtain only month and day information from birthday. Then you can use the methods `MonthDay::isAfter` and `MonthDay::isBefore` to determine the zodiac sign for the birthday.
 
+As you can see, the built-in Java classes do almost all the work. At this point, you just need to think about how to format the class `Period` to display the age, and add ordinal numbers for the dates in the zodiac sign information.
 
 ## Examples
 
